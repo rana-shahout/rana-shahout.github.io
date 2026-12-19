@@ -1,5 +1,9 @@
 # Add a new item with a date and Markdown text. Newest items appear first.
 # Month-only dates are intentional when the source gives no exact day.
+- date: "2026-12"
+  text: "[From Score Distributions to Balance: Plug-and-Play Mixture-of-Experts Routing](https://arxiv.org/pdf/2510.03293) was accepted to SIGMETRICS '27."
+- date: "2026-11"
+  text: "I gave two talks: at the BU Data Systems Seminar and the Brown University CS Seminar."
 - date: "2026-10-02"
   text: "New preprint: [Jumping the Line: Exploiting Length Predictions in LLM Scheduling](https://arxiv.org/abs/2610.03430)."
 - date: "2026-05"
